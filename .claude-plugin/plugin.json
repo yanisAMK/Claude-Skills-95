@@ -1,0 +1,10 @@
+{
+  "name": "claudeskills",
+  "description": "Claude Code skills. application-security-hardening: assess, harden and verify an application's security with counted coverage, evidence-backed findings and fixes proven by tests. autonomous-engineering: a lead-orchestrator workflow that takes an engineering task from investigation to verified delivery with a team of specialist subagents.",
+  "version": "1.1.0",
+  "author": {
+    "name": "yanisAMK"
+  },
+  "keywords": ["skills", "security", "appsec", "hardening", "threat-modeling", "orchestration", "subagents", "engineering", "planning", "code-review", "testing"],
+  "skills": "./skills/"
+}

@@ -1,0 +1,19 @@
+{
+  "name": "claudeskills",
+  "owner": {
+    "name": "yanisAMK"
+  },
+  "metadata": {
+    "description": "Claude Code skills: application-security-hardening and autonomous-engineering.",
+    "version": "1.1.0"
+  },
+  "plugins": [
+    {
+      "name": "claudeskills",
+      "source": "./",
+      "description": "application-security-hardening: assess, harden and verify an application's security with evidence. autonomous-engineering: take an engineering task from investigation to verified delivery with a coordinated team of subagents.",
+      "version": "1.1.0",
+      "category": "development"
+    }
+  ]
+}
